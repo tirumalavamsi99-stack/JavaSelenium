@@ -1,8 +1,9 @@
 package com.example;
 
-import static org.junit.Assert.assertTrue;
-
-import org.junit.Test;
+//import static org.junit.Assert.assertTrue;
+//import org.junit.Test;
+import org.testng.annotations.*;
+import static org.testng.asserts.Assertion.*;
 
 /**
  * Unit test for simple App.
@@ -15,6 +16,6 @@ public class AppTest
     @Test
     public void shouldAnswerWithTrue()
     {
-        assertTrue( true );
+        //assertTrue( true );
     }
 }
